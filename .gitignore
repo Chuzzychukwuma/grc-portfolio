@@ -1,0 +1,14 @@
+# Never commit secrets
+.env
+*.pem
+*.key
+credentials
+.aws/
+*accessKeys*.csv
+
+# Private notes and job tracking stay off a public repo
+private/
+
+# OS clutter
+.DS_Store
+Thumbs.db
