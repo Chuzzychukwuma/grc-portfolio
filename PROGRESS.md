@@ -8,7 +8,7 @@ Method for every topic: Learn → Practise → Produce evidence → Get feedback
 ---
 
 ## Weeks 1–2: GRC basics
-- [ ] Day 1: What GRC is and what a junior analyst does (read 3–4 real job ads, list repeated tasks)
+- [x] Day 1: What GRC is and what a junior analyst does (read 3–4 real job ads, list repeated tasks)
 - [ ] Day 2: CIA triad, assets, threats vs vulnerabilities, controls
 - [ ] Day 3: Risk basics: likelihood × impact, inherent vs residual, treat / tolerate / transfer / terminate
 - [ ] Day 4: Governance: policies, roles, accountability
@@ -115,4 +115,4 @@ Method for every topic: Learn → Practise → Produce evidence → Get feedback
 
 | Week | Hours | What I did | What's still unclear |
 | --- | --- | --- | --- |
-| 1 | | | |
+| 1 (29 Nov–7 Dec) | ~6.5 | Baseline test; Simply Cyber "What is GRC" + Secureframe GRC overview; risk scenario (admin account with no MFA): threat/vulnerability/impact, CIA triad, likelihood × impact on a risk matrix, AWS shared responsibility, preventive/detective/corrective controls; frameworks vs laws (ISO 27001, SOC 2, NIST CSF, CIS, Cyber Essentials, UK GDPR); analysed 4 UK GRC job ads (ISO 27001, Cyber Essentials and GDPR in all 4) | Keeping risk and control apart; framework (optional) vs law (mandatory); NIST CSF functions; contractual obligations. Took a week off mid-week, so the plan slips ~1 week |
