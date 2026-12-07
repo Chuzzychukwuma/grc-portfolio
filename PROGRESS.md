@@ -43,11 +43,12 @@ Method for every topic: Learn → Practise → Produce evidence → Get feedback
 ## Weeks 9–10: SOC 2 + customer assurance
 - [ ] SOC 2: Type I vs II, Trust Services Criteria, exceptions, user entity controls
 - [ ] **Exercise B: CAIQ-style security questionnaire for NimbusDesk**
+- [ ] Exercise B AI check: compare an AI draft with my answers, verify it against evidence, log its errors
 - [ ] Audit evidence pack
 - [ ] CISMP study started (~2h/week)
 
 ## Weeks 11–12: Third-party risk, privacy, incidents
-- [ ] **Exercise C: 2 supplier assessments, each with a SOC 2 report review** (one supplier is the AI model provider) (supplier risks into the register)
+- [ ] **Exercise C: 2 supplier assessments, each with a SOC 2 report review** (one supplier is the AI model provider); compare my SOC 2 review with an AI summary and note what it missed (supplier risks into the register)
 - [ ] DPA review + privacy notes (lawful bases, rights, DPIAs, transfers)
 - [ ] **Exercise D: breach tabletop** (incl. deciding whether the GDPR 72-hour rule applies)
 - [ ] One-page notes: PCI DSS, HIPAA, DORA
