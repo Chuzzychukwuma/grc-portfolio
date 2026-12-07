@@ -16,6 +16,7 @@ Free and official sources first. Each entry says what it's for and when in the p
 | AWS docs: Security Hub, AWS Config, CloudTrail | AWS security | How to enable the tools and read the CIS findings | 11–14 |
 | [BCS CISMP](https://www.bcs.org/qualifications-and-certifications/certifications-for-professionals/information-security-and-ccp-assured-service-certifications/bcs-foundation-certificate-in-information-security-management-principles/) | CISMP | Syllabus and exam booking (about 40 hours of prep) | 9–16 |
 | Search "SOC 2 Trust Services Criteria explained" | SOC 2 | Overview only, not audit-level | 9–12 |
+| [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) + ISO/IEC 42001 overview + EU AI Act summaries | AI governance | Awareness only: AI risks for NimbusDesk's AI assistant and the one-page note | 11–12 |
 
 ## Adding a resource
 

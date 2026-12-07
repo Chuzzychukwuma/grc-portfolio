@@ -2,7 +2,7 @@
 
 ## The company (fictional)
 
-**NimbusDesk Ltd**: a UK B2B SaaS company, about 60 staff, selling helpdesk software to UK and EU businesses. It runs on AWS (EC2, S3, RDS), uses Microsoft 365, and holds customer contact data and support tickets. A large customer has asked for ISO 27001, so leadership wants to know where it stands.
+**NimbusDesk Ltd**: a UK B2B SaaS company, about 60 staff, selling helpdesk software to UK and EU businesses. It runs on AWS (EC2, S3, RDS), uses Microsoft 365, and holds customer contact data and support tickets. Its helpdesk includes an AI assistant that drafts replies to customer tickets using a third-party AI model, so ticket data is sent to that provider. A large customer has asked for ISO 27001, so leadership wants to know where it stands.
 
 *(Rename or adjust it, but keep one company across all four deliverables.)*
 

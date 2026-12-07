@@ -25,7 +25,7 @@ Method for every topic: Learn → Practise → Produce evidence → Get feedback
 
 ## Weeks 5–6: Risk + SC-900
 - [ ] Inherent vs residual, control types (preventive / detective / corrective)
-- [ ] **Portfolio 1: 15-risk register with remediation columns**
+- [ ] **Portfolio 1: 15-risk register with remediation columns** (incl. 2–3 AI risks)
 - [ ] Control mapping (risks → Annex A)
 - [ ] SC-900 Microsoft Learn path + practice assessment
 - [ ] **SC-900 passed**
@@ -47,10 +47,11 @@ Method for every topic: Learn → Practise → Produce evidence → Get feedback
 - [ ] CISMP study started (~2h/week)
 
 ## Weeks 11–12: Third-party risk, privacy, incidents
-- [ ] **Exercise C: 2 supplier assessments, each with a SOC 2 report review** (supplier risks into the register)
+- [ ] **Exercise C: 2 supplier assessments, each with a SOC 2 report review** (one supplier is the AI model provider) (supplier risks into the register)
 - [ ] DPA review + privacy notes (lawful bases, rights, DPIAs, transfers)
 - [ ] **Exercise D: breach tabletop** (incl. deciding whether the GDPR 72-hour rule applies)
 - [ ] One-page notes: PCI DSS, HIPAA, DORA
+- [ ] One-page AI governance note: ISO/IEC 42001, NIST AI RMF, EU AI Act
 
 ## Weeks 13–14: AWS security compliance
 - [ ] Learn to Cloud Phase 4: Compute & Cost Foundations
@@ -98,6 +99,7 @@ Method for every topic: Learn → Practise → Produce evidence → Get feedback
 | Customer questionnaires | 9–10 | Exercise B |
 | Third-party risk | 11–12 | Exercise C |
 | Privacy | 11–12 | DPA review + notes |
+| AI governance | 5–12 | AI risks in register, AI provider assessment, one-pager |
 | Incident response | 11–12 | Exercise D |
 | Cloud security + CIS | 13–14 | AWS assessment |
 | IAM access reviews | 13–14 | IAM review |
